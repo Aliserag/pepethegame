@@ -85,6 +85,15 @@ export default function Document() {
           href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
           rel="stylesheet"
         />
+
+        {/* Cloudflare Web Analytics: visit counts */}
+        {process.env.NODE_ENV === "production" && (
+          <script
+            type="module"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon='{"token": "0bbed055dfb542b498d902331d494e67"}'
+          />
+        )}
       </Head>
       <body>
         <Main />
